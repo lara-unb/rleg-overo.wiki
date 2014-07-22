@@ -24,23 +24,23 @@ It was designed for support two DC supply, one that provide a specific voltage f
  3. Create a file named .mykermrc
  4. Write in the file:
 
-```	set line /dev/ttyUSB0
-	set flow-control none
-	set carrier-watch off
-	set speed 115200
-	connect
-```
-  5. Start kermit
-<put>
-	$ kermit
-<put/>
+   ```
+   set line /dev/ttyUSB0
+   set flow-control none
+   set carrier-watch off
+   set speed 115200
+   connect
+   ```
+
+ 5. Start kermit
+
+    ```
+    $ kermit
+    ```
+
  6. Turn on the Overo Board and wait the boot process
  7. Login with some user
 
 ### Preparing the Gumstix for receve the files
 
-```
     root@overo:\# kermit -rz
-```
-
-##### Sending some file for the Gumstix

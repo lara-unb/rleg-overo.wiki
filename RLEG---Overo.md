@@ -3,9 +3,6 @@
  Wiki Version
 -->
 
-RLEG - Overo
-============
-
 <!--Abstract-->
 This document focuses on the set-up and use of a platform deverloped with general propose for robotic in the laboratory. It was a set of the main board with a [Gumstix Overo](https://www.gumstix.com/) processor box and the PINTO-TH breakout board and auxiliary board to connect with the actuator and sensors. In this notes is the description of the use in the original propose in a knee prosthesis and a brief information for how to use for other applications.
 

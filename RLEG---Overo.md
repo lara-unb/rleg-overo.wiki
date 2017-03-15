@@ -9,7 +9,7 @@ This document focuses on the set-up and use of a platform deverloped with genera
 ## Introduction
 
 ### Powering the System
-It was designed for support two DC supply, one that provide a specific voltage for the sensors and processor e other for the actuator witch can be control by the software. The fist supply can be in the range of 5V to 12V. But it usually not very stable in voltage greater than 10.5V.
+It was designed for support two DC supply, one that provide a specific voltage for the sensors and processor e other for the actuator witch can be control by the software. The fist supply can be in the range of 5V to 12V. But the system is not stable in any voltage greater than 10.5V.
 
 ### Connections
 

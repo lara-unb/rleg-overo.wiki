@@ -16,7 +16,7 @@ It was designed for support two DC supply, one that provide a specific voltage f
 ## Instaling the Linux Kernel on the Overo
 [angsbrom on overo]
 
-## Runnig and Compiling Programs
+## Running and Compiling Programs
 ### Conection with Overo by Kermit on Linux 
 
  1. Connect the cable USB mini-B
